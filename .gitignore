@@ -1,0 +1,4 @@
+.env
+mattermost_app/
+__pycache__/
+*.log
